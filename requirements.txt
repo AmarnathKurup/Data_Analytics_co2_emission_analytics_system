@@ -1,0 +1,19 @@
+# ============================================================
+# Dependencies for the AI-Driven CO2 Emission Analytics System
+# Install everything with:  pip install -r requirements.txt
+# ============================================================
+
+streamlit>=1.30        # interactive dashboard / web app framework
+pandas>=2.0            # data loading, cleaning and manipulation
+numpy>=1.24            # numerical operations
+scikit-learn>=1.3      # machine-learning model (Linear Regression) + scaling
+plotly>=5.18           # interactive charts used in the dashboard
+matplotlib>=3.7        # plotting (used for offline / notebook EDA)
+seaborn>=0.12          # statistical visualisation (offline / notebook EDA)
+openpyxl>=3.1          # lets pandas read .xlsx Excel files
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2
+joblib>=1.3
+transformers>=4.40
+torch>=2.2
